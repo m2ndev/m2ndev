@@ -15,11 +15,11 @@ Rather than focusing on a single framework or technology, I enjoy solving comple
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=M2N76&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=m2ndev&show_icons=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=M2N76&theme=buefy&hide_border=false)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=m2ndev&theme=buefy&hide_border=false)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=M2N76&theme=buefy&hide_border=false&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=m2ndev&theme=buefy&hide_border=false&layout=compact)
 
 ---
 
