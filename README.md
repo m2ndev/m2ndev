@@ -9,7 +9,7 @@ Rather than focusing on a single framework or technology, I enjoy solving comple
 🚀 Currently working with React, Next.js, TypeScript, Python, Node.js, ERPNext, SharePoint, and automation technologies.
 
 📄 Learn more about my professional experience on my LinkedIn:
-<a href="https://www.linkedin.com/in/mohammad-mohammadi-navasatli-a95617143/" target="_blank">LinkedIn Profile</a>
+<a href="https://www.linkedin.com/in/m2ndev/" target="_blank">LinkedIn Profile</a>
 
 ---
 
